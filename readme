@@ -146,12 +146,6 @@ void loop() {
 
 # Observation
 
-<img width="1423" height="1105" alt="image" src="https://github.com/user-attachments/assets/4e6e0d96-216f-41c4-a4d7-ca7d4e03cf5a" />
-
-# Result
-
-Thus, the **16×2 LCD was successfully interfaced with Arduino UNO using an I2C module**, and the temperature and humidity values obtained from the DHT11 sensor were successfully displayed on the LCD. The experiment demonstrates the use of **I2C communication for efficient sensor-data display** in embedded and IoT applications.
-
 
 # Result
 
